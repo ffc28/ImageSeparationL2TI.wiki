@@ -13,3 +13,4 @@
 
 # Linear non-stationary mixing model:
 ## Patch method
+### Permutation alignment
