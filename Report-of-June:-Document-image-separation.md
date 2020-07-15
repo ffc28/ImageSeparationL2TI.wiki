@@ -1,4 +1,5 @@
 # Introduction: document image separation (show through, bleed through)
+## Recto-verso as two mixtures
 
 # Different mixing model: 
 ## Linear stationary
