@@ -3,7 +3,7 @@
 
 # Different mixing model: 
 ## Linear stationary
-
+$X = AS$
 
 # Linear stationary mixing model:
 ## ICA, independence (if not Gaussian, everything is fine)
