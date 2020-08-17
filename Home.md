@@ -15,8 +15,8 @@ Fangchen:
 2. I want to create a place where we can exchange files, codes, and figures. If Gitlab.paris13 is not available, then Github is a good tool
 3. We can start with the document restoration in which some research works are going on. Two things important: a) the mixing model, pay attention to the fact that the pixels are positive. b) Independent Assumption: I don't know if the image sources recto-verso are independent or not.
 4. We can begin with a "Fake" mixing model (mixing of one block of images without mean value) to test the independent assumption
-5. Then we'll do something with the mixing model. Maybe this problem is easy
-6. Why are the two source components correlated? Decomposition into a specific dictionary can reduce independency? This can also include the learning process for Xhenis
+5. Then we'll do something with the mixing model. Maybe this problem is easy.
+6. Why are the two source components correlated? Decomposition into a specific dictionary can reduce independency? This can also include the learning process for Xhenis.
 7. For the de-smoking problem, the first idea is to put it into the frame of multichannel separation: several blocks or several frames of video with the hypothesis that smoking is varying slowly.
 
 ### 26/05:
@@ -33,15 +33,15 @@ I had a reunion with Xhenis with some questions in the paper: blind separation f
 	
 ### 27/05:
 Fangchen: 
-I had a reunion with Xhenis where we discussed the paper blind separation for document restoration
-1. The sum-row-to-one constrain of the mixing matrix is just to satisfy the interval of the mixtures and the sources. However, it can not remove the scaling ambiguity
-2. My guess why they use this positivity constrain of the sources is due to the non-linear mixing model. We've to find a way to verify if the local linear model is correct for zero-mean sources
-3. We want to investigate the correlation condition of the real sources. Xhenis thinks that the real sources could be naturally correlated (not just because they're not zero-mean)
+I had a reunion with Xhenis where we discussed the paper blind separation for document restoration.
+1. The sum-row-to-one constrain of the mixing matrix is just to satisfy the interval of the mixtures and the sources. However, it can not remove the scaling ambiguity.
+2. My guess why they use this positivity constrain of the sources is due to the non-linear mixing model. We've to find a way to verify if the local linear model is correct for zero-mean sources.
+3. We want to investigate the correlation condition of the real sources. Xhenis thinks that the real sources could be naturally correlated (not just because they're not zero-mean).
 4. For image containing documents, do we have a saturation problem? I guess it's not like audio signals
 
 ### 29/05:
 Fangchen: 
-1. With Xhenis, we look at the BSS with images using sparsity. We looked at the Laplacian and dictionary learning technique to make images sparse
+1. With Xhenis, we look at the BSS with images using sparsity. We looked at the Laplacian and dictionary learning techniques to make images sparse.
 2. I suggest that, first, Xhenis can use some source images (ground truth) to synthesis the mixtures using a traditional model (zero mean, etc). Then apply the sparsity-based (Laplacian or Wavelet) method to separate the source
 3. Then in a second step, we will investigate the real-world model of document bleed-through and find a more adapted mixing model
 
@@ -53,25 +53,25 @@ Fangchen:
 Fangchen: 
 1. One possible idea: for now the document separation is based on ICA or dictionary learning-based image inpainting. I think we can combine them and use dictionary-based BSS for the determined separation.
 2. This problem is already investigated in Abolghasemi, V., Ferdowsi, S., & Sanei, S. (2012). Blind separation of image sources via adaptive dictionary learning. IEEE Transactions on Image Processing, 21(6), 2921-2930. Then our contribution can be the 2D convolutional model.
-3. The underdetermined BSS is another possible track
+3. The underdetermined BSS is another possible track.
 
 
 ### 08/06:
 Fangchen: 
 1. With Xhenis, we talked about the BCD (PALM) algorithm and the dictionary learning algorithm.
 2. We can use the ICA measurement to measure the independence level of old documents which is a big motivation of using the sparsity-based method.
-3. We can compare the naive (sparsity in the spatial domain of images) sparse method with ICA to see the difference
+3. We can compare the naive (sparsity in the spatial domain of images) sparse method with ICA to see the difference.
 4. We can start to use a dictionary learning package to learn some toy dictionary and to see if the implementation is realizable or not.
-5. We talked about the Bayesian interpretation of the l2-l1 minimization problem
+5. We talked about the Bayesian interpretation of the l2-l1 minimization problem.
 6. We've to provide some quantitative measures for the evaluations (SDR, SIR, and SAR). In the worst case, I translate the Matlab package to Python
-7. Xhenis should have access to the calculation cluster
+7. Xhenis should have access to the calculation cluster.
 
 ### 10/06:
 Azeddine: 
 1. For synthesis mixtures, the evaluations can be done with the help of ground truth images, but in real-world applications, the ground truth is not available.
-2. Instead of evaluating in a pixel-wise way the separated images, we should think of the statistical way. The idea is to compare the statistical distribution of the clean image and the separated image
+2. Instead of evaluating in a pixel-wise way the separated images, we should think of the statistical way. The idea is to compare the statistical distribution of the clean image and the separated image.
 3. Xhenis can start in a parallel way of studying the image separation and image evaluation.
-4. Azeddine also talked about the multi-scale thing
+4. Azeddine also talked about the multi-scale thing.
 
 ### 16/06:
 Fangchen: 
@@ -81,17 +81,17 @@ Fangchen:
 
 ### 17/06:
 Azeddine: 
-1. Xhenis should make a plan of the internship as a function of the defense date etc
-2. Measuring the quality of an image is different from measuring the separation performance. We should concentrate on the similarity between the original source images and the estimated one
-3. Xhenis'll prepare a presentation (some pages of slides) to present what she does during the week. This can be done once two weeks. This will help Xhenis to better organize the internship
+1. Xhenis should make a plan of the internship as a function of the defense date etc.
+2. Measuring the quality of an image is different from measuring the separation performance. We should concentrate on the similarity between the original source images and the estimated one.
+3. Xhenis'll prepare a presentation (some pages of slides) to present what she does during the week. This can be done once two weeks. This will help Xhenis to better organize the internship.
 4. For ICA, we should start with simple examples (some source images that we know are independent) to see the efficiency of the FastICA or ICA method. 
 5. At the same time, we can try to use the block methods to test the FastICA. Dividing the images into blocks is a good way to break the dependency between the images so that we can vectorize them.
 
 
 ### 18/06:
 Fangchen: 
-1. Xhenis starts using the package of randomized dependence coefficient to measure the independence between two signals (1d or 2d)
-2. In the paper of "A blind source separation technique for document restoration", the author supposes that the source images are of positive value and they don't remove the mean during the separation.
+1. Xhenis starts using the package of the [Randomized Dependence Coefficient (RDC)](https://github.com/ffc28/ImageSeparationL2TI/blob/master/Math/Ref/The-randomized-dependence-coefficient.pdf) to measure the independence between two signals (1d or 2d).
+2. In the paper of [A blind source separation technique for document restoration](https://github.com/ffc28/ImageSeparationL2TI/blob/master/Separation/Ref/A%20Blind%20Source%20Separation%20Technique%20for%20Document%20Restoration.pdf), the author supposes that the source images are of positive value and they don't remove the mean during the separation.
 3. I think that it does not violate our mixing model where we remove the mean before the separation (because we suppose that the sources are of zero-mean).
 4. Maybe we can do something like this: we first learn the dictionary from some clean document images to get the dictionary. Then we assume a linear mixing model of document images in a small block (the same block used for dictionary learning). Then we do the separation for each block with their own mixing matrix based on the learned dictionary
 5. This idea has a huge link with IVA: in IVA, we have a linear separation problem for each frequency in the STFT domain. Here we have a linear separation problem for each column in the code domain. We can try to use Group-Lasso or WGL to introduce some correlation between blocks because we use overlapped blocks here. 
@@ -190,7 +190,7 @@ Fangchen:
 1. It seems that for "hard" sources, ICA and soft thresholding based three projections method does not work. Find out why
 2. Before doing that, we can try Infomax. If Infomax does not work for "hard" sources, then we can begin the investigations
 3. Are those sources close to a Gaussian distribution? Yes, I used the Kurtosis to measure it.
-4. We should try with GMCA in Python
+4. We should try with [GMCA in Python](https://github.com/jbobin/pyGMCALab)
 
 
 
@@ -200,11 +200,11 @@ Fangchen:
 1. Maybe we can try with DnCNN for de-noising. But it seems it has nothing to do with document images. Maybe we can have two papers in the end and one cites another? One paper about deep learning-based image separation another is about chirality dictionary learning-based document separation?
 
 
-05/08:
+### 05/08:
 Fangchen:  
 1. Later on, we can try this deep learning-based method: https://github.com/SaoYan/DnCNN-PyTorch
 
-17/08:
+### 17/08:
 Fangchen:  
 1. 
 
