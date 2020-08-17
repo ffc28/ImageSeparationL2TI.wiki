@@ -3,6 +3,15 @@
 
 # Different mixing model: 
 ## Linear stationary
+Lors du passage d'une onde gravitationnelle, en supposant que l'on connaisse la direction de la source dans le ciel, on peut écrire ce que mesure le réseau de détecteur comme 
+```math
+x=Fh+n
+```
+où :
+   * $`x\in\mathbb{R}^3`$ : données mesurées
+   * $`F\in\mathcal{M}_{3,2}(\mathbb{R})`$ : matrice de mélange (diagramme d'antenne)
+   * $`h\in\mathbb{R}^2`$ : signal gravitationnel
+   * $`n\in\mathbb{R}^3`$ : bruit additif  
 
 # Linear stationary mixing model:
 ## ICA, independence (if not Gaussian, everything is fine)
