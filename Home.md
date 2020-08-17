@@ -20,22 +20,24 @@ Fangchen:
 7. For the de-smoking problem, the first idea is to put it into the frame of multichannel separation: several blocks or several frames of video with the hypothesis that smoking is varying slowly.
 
 ### 26/05:
-Fangchen: I had a reunion with Xhenis with some questions in the paper: blind separation for document restoration (eq 5.2 and the source superposition factor):
-	  1. We talked about source separation (BSS) in general. The BSS is usually treated in two scenarios, determined and underdetermined. In the determined case, we use ICA, in the underdetermined case, we use sparsity.
-	  2. We talked about the zero-mean problem: why do we usually remove the mean value of the observation before the separation? (ambiguity problem? weighting problem?) Is it suitable for images? What does the mean value of an image represent? Is it important?
-	  3. Even the negative value of an image pixel does not make sense, it does not block us from using negative values during the separation. But the authors of the paper think differently. Why?
-	  4. We talked about the constraints on the mixing matrix. Normally we have a normalization constrain on the column of the mixing matrix. But in the paper, they use a sum-row-to-one constrain. Why? Does it have sth to do with the background?
-	  5. We talked about the ambiguity problem of the separation. The permutation ambiguity is harmful when we deal with several separations (several blocks). Xhenis thinks that using superposed blocks can help. How does this paper do it?
-	  6. I think that the mathematical formulation in section 5 is there because they want to keep the images positive all the time and they have this sum-row-to-one constrain. Is it really necessary?
-	  7. We talked about the whitening pre-processing. Same question: is it suitable for images?
- 	  8. Xhenis thinks that the sum-row-to-one constrain on the mixing matrix can be linked to probability. It's a very interesting interpretation. How can it help us see things more clearly?
+Fangchen: 
+I had a reunion with Xhenis with some questions in the paper: blind separation for document restoration (eq 5.2 and the source superposition factor):
+1. We talked about source separation (BSS) in general. The BSS is usually treated in two scenarios, determined and underdetermined. In the determined case, we use ICA, in the underdetermined case, we use sparsity.
+2. We talked about the zero-mean problem: why do we usually remove the mean value of the observation before the separation? (ambiguity problem? weighting problem?) Is it suitable for images? What does the mean value of an image represent? Is it important?
+3. Even the negative value of an image pixel does not make sense, it does not block us from using negative values during the separation. But the authors of the paper think differently. Why?
+4. We talked about the constraints on the mixing matrix. Normally we have a normalization constrain on the column of the mixing matrix. But in the paper, they use a sum-row-to-one constrain. Why? Does it have sth to do with the background?
+5. We talked about the ambiguity problem of the separation. The permutation ambiguity is harmful when we deal with several separations (several blocks). Xhenis thinks that using superposed blocks can help. How does this paper do it?
+6. I think that the mathematical formulation in section 5 is there because they want to keep the images positive all the time and they have this sum-row-to-one constrain. Is it really necessary?
+7. We talked about the whitening pre-processing. Same question: is it suitable for images?
+8. Xhenis thinks that the sum-row-to-one constrain on the mixing matrix can be linked to probability. It's a very interesting interpretation. How can it help us see things more clearly?
 	
 ### 27/05:
-Fangchen: I had a reunion with Xhenis where we discussed the paper blind separation for document restoration
-	  1. The sum-row-to-one constrain of the mixing matrix is just to satisfy the interval of the mixtures and the sources. However, it can not remove the scaling ambiguity
-          2. My guess why they use this positivity constrain of the sources is due to the non-linear mixing model. We've to find a way to verify if the local linear model is correct for zero-mean sources
-	  3. We want to investigate the correlation condition of the real sources. Xhenis thinks that the real sources could be naturally correlated (not just because they're not zero-mean)
-	  4. For image containing documents, do we have a saturation problem? I guess it's not like audio signals
+Fangchen: 
+I had a reunion with Xhenis where we discussed the paper blind separation for document restoration
+1. The sum-row-to-one constrain of the mixing matrix is just to satisfy the interval of the mixtures and the sources. However, it can not remove the scaling ambiguity
+2. My guess why they use this positivity constrain of the sources is due to the non-linear mixing model. We've to find a way to verify if the local linear model is correct for zero-mean sources
+3. We want to investigate the correlation condition of the real sources. Xhenis thinks that the real sources could be naturally correlated (not just because they're not zero-mean)
+4. For image containing documents, do we have a saturation problem? I guess it's not like audio signals
 
 ### 29/05:
 Fangchen: 1. With Xhenis, we look at the BSS with images using sparsity. We looked at the Laplacian and dictionary learning technique to make images sparse
