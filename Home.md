@@ -133,7 +133,7 @@ Fangchen:
 1. Xhenis has some results of the comparison between the patch method and the no-patch method for separation. She puts all the results on the wiki page.
 2. With these results, I think we can now try the sparsity-based method and/or dictionary learning-based method
 3. For now, the multi-scale is not put into use. Maybe it can help us with the scaling ambiguity?
-4. The permutation can be maybe solved with the assumptions on the mixing matrix
+4. The permutation can be maybe solved with the assumptions on the mixing matrix.
 
 
 ### 09/07:
@@ -155,43 +155,41 @@ Azeddine:
 4. Xhenis synthesis a report before next Monday.  
 
 Fangchen: 
-1. It would be interesting to compare the RDC before and after the transform (DCT or dictionary)
+1. It would be interesting to compare the RDC before and after the transform (DCT or dictionary).
 
 
 ### 16/07:
 Fangchen: 
-1. It would be interesting to compare the sparsity level vs the correlation level of the estimated images
-2. It seems that the plug-in methods work for the determined case for image sources. But why? In theory, we can use all the de-noising methods that we want
-3. It seems that the plug-in method depends on the condition number of the mixing matrix. Maybe it's a good idea to do the whitening processing. But if we do that, can we still deal with the partially correlated sources?
+1. It would be interesting to compare the sparsity level vs the correlation level of the estimated images.
+2. It seems that the plug-and-play methods work for the determined case for image sources. But why? In theory, we can use all the de-noising methods that we want.
+3. It seems that the plug-and-play method depends on the condition number of the mixing matrix. Maybe it's a good idea to do the whitening processing. But if we do that, can we still deal with the partially correlated sources?
 4. Are there "learning"-based de-noising methods?
-5. One of the advantages of the plug-in is maybe to deal with the color images using the color images de-noising methods.
-6. If plug-in methods work, then we need to concentrate on the mixing model. The linear stationary model is too simple. 
-7. We should, of course, compare the plug-in dictionary method with the analysis and synthesis dictionary method
+5. One of the advantages of the plug-and-play is maybe to deal with the color images using the color images de-noising methods.
+6. If plug-and-play methods work, then we need to concentrate on the mixing model. The linear stationary model is too simple. 
+7. We should, of course, compare the plug-and-play dictionary method with the analysis and synthesis dictionary method.
 8. One way of choosing the plugin method is maybe based on the evaluation method (image quality evaluation)
 
 
 ### 21/07:
 Fangchen: 
-1. I think the method of three projection is a good way of taking into account the image source during the separation. We can try with TV, non-local mean, wavelet-based method, and dictionary-learning based method
+1. I think the method of three projection is a good way of taking into account the image source during the separation. We can try with TV, non-local mean, wavelet-based method, and dictionary-learning based method.
 	  
 
 ### 22/07:
 Azeddine: 
 1. The report of Xhenis is not pedagogical enough.
-2. Next week he will send Xhenis the version with his remarks
-3. It's important to generalize the 1D separation method into 2D, meaning that we take into account the property of images
+2. Next week he will send Xhenis the version with his remarks.
+3. It's important to generalize the 1D separation method into 2D, meaning that we take into account the property of images.
 4. It's important to do the blind evaluation without ground truth. Xhenis can at least do some experiments now on the wavelet coefficients of the clean images and do some investigations on the distribution of the wavelet coefficients. Normally, they follow a Beta distribution? (Generalized Gaussian distribution?)
-5. Azeddine shares the references for this point
+5. Azeddine shares the references for this point.
 	  
-
 
 ### 31/07:
 Fangchen: 
-1. It seems that for "hard" sources, ICA and soft thresholding based three projections method does not work. Find out why
-2. Before doing that, we can try Infomax. If Infomax does not work for "hard" sources, then we can begin the investigations
+1. It seems that for "hard" sources, ICA and soft thresholding based three projections method does not work. Find out why.
+2. Before doing that, we can try Infomax. If Infomax does not work for "hard" sources, then we can begin the investigations.
 3. Are those sources close to a Gaussian distribution? Yes, I used the Kurtosis to measure it.
 4. We should try with [GMCA in Python](https://github.com/jbobin/pyGMCALab)
-
 
 
 ## August 2020
@@ -206,7 +204,8 @@ Fangchen:
 
 ### 17/08:
 Fangchen:  
-1. 
+1. Xhenis finds out through experiments that dictionary-learning can really capture the chirality of document images. Then theoretically, dictionary-learning based separation should be better than the wavelet method because the particular document image properties are learned through dictionary-learning and double dictionary should be better than single dictionary because the chirality is taken into account.
+
 
 
 
