@@ -4,7 +4,6 @@
 # Different mixing model: 
 ## Linear stationary
 
-
 # Linear stationary mixing model:
 ## ICA, independence (if not Gaussian, everything is fine)
 ## If not, how?
