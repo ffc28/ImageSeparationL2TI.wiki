@@ -40,9 +40,10 @@ I had a reunion with Xhenis where we discussed the paper blind separation for do
 4. For image containing documents, do we have a saturation problem? I guess it's not like audio signals
 
 ### 29/05:
-Fangchen: 1. With Xhenis, we look at the BSS with images using sparsity. We looked at the Laplacian and dictionary learning technique to make images sparse
-	  2. I suggest that, first, Xhenis can use some source images (ground truth) to synthesis the mixtures using a traditional model (zero mean, etc). Then apply the sparsity-based (Laplacian or Wavelet) method to separate the source
-	  3. Then in a second step, we will investigate the real-world model of document bleed-through and find a more adapted mixing model
+Fangchen: 
+1. With Xhenis, we look at the BSS with images using sparsity. We looked at the Laplacian and dictionary learning technique to make images sparse
+2. I suggest that, first, Xhenis can use some source images (ground truth) to synthesis the mixtures using a traditional model (zero mean, etc). Then apply the sparsity-based (Laplacian or Wavelet) method to separate the source
+3. Then in a second step, we will investigate the real-world model of document bleed-through and find a more adapted mixing model
 
 
 
