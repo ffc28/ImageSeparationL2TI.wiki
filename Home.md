@@ -204,9 +204,23 @@ Fangchen:
 
 ### 17/08:
 Fangchen:  
-1. Xhenis finds out through experiments that dictionary-learning can really capture the chirality of document images. Then theoretically, dictionary-learning based separation should be better than the wavelet method because the particular document image properties are learned through dictionary-learning and double dictionary should be better than single dictionary because the chirality is taken into account.
+1. Xhenis finds out through experiments that dictionary-learning can really capture the chirality of document images. Then theoretically, dictionary-learning based separation should be better than the wavelet method because the particular document image properties are learned through dictionary-learning and the double dictionary should be better than the single dictionary because the chirality is taken into account.
 
+### 19/08
+Xhenis:
+1. Xhenis presented the work about blind quality evaluation and the results of using double and single dictionary learning denoising for separation.
 
+Azeddine:
+1. For the blind quality evaluation problem, Azeddine thinks that 15 images are not enough.
+2. Azeddine suggests that, instead of using fitted parameters of a given distribution, we can also consider high-order statistics (e.g. kurtosis).
+3. The final target of investigating the fitted parameters or the higher-order statistics is to measure the discrepancy and associate it with the separation quality.
+4. The classical wavelets only consider limited directions in an image (horizontal, vertical, and diagonal). One possible track is to consider directional wavelets
+5. Azeddine suggested the references of [Dan Ruderman](https://scholar.google.fr/citations?hl=fr&user=FPHNB5cAAAAJ&view_op=list_works&sortby=pubdate) and another author from University of New York.
+6. Azeddine thinks that 15 images for dictionary learning are not enough.
+
+Fangchen:
+1. Kurtosis has a strong link with the separation process (it's the core idea of ICA). The kurtosis of the mixed source (in the spatial domain) should be closer to zero (it means that the distribuion is close to Gaussian) than the original sources (and the estimated sources). Can kurtosis be one of the statistical measure of the separation?
+2. We can, of course, increase the number of images to learn a better dictionary, but one possible way to avoid the high computational cost is to use the oracle dictionary: we train the dictionary and use the dictionary for separation on the same original sources. These experiments can give us some insights of how the double dictionary is better than the single dictionary method.
 
 
 ## September 2020
