@@ -215,15 +215,20 @@ Azeddine:
 2. Azeddine suggests that, instead of using fitted parameters of a given distribution, we can also consider high-order statistics (e.g. kurtosis).
 3. The final target of investigating the fitted parameters or the higher-order statistics is to measure the discrepancy and associate it with the separation quality.
 4. The classical wavelets only consider limited directions in an image (horizontal, vertical, and diagonal). One possible track is to consider directional wavelets
-5. Azeddine suggested the references of [Dan Ruderman](https://scholar.google.fr/citations?hl=fr&user=FPHNB5cAAAAJ&view_op=list_works&sortby=pubdate) and another author from University of New York.
+5. Azeddine suggested the references of [Dan Ruderman](https://scholar.google.fr/citations?hl=fr&user=FPHNB5cAAAAJ&view_op=list_works&sortby=pubdate) and another author from the University of New York.
 6. Azeddine thinks that 15 images for dictionary learning are not enough.
 
 Fangchen:
-1. Kurtosis has a strong link with the separation process (it's the core idea of ICA). The kurtosis of the mixed source (in the spatial domain) should be closer to zero (it means that the distribuion is close to Gaussian) than the original sources (and the estimated sources). Can kurtosis be one of the statistical measure of the separation?
-2. We can, of course, increase the number of images to learn a better dictionary, but one possible way to avoid the high computational cost is to use the oracle dictionary: we train the dictionary and use the dictionary for separation on the same original sources. These experiments can give us some insights of how the double dictionary is better than the single dictionary method.
-
+1. Kurtosis has a strong link with the separation process (it's the core idea of ICA). The kurtosis of the mixed source (in the spatial domain) should be closer to zero (it means that the distribution is close to Gaussian) than the original sources (and the estimated sources). Can kurtosis be one of the statistical measures of the separation?
+2. We can, of course, increase the number of images to learn a better dictionary, but one possible way to avoid the high computational cost is to use the oracle dictionary: we train the dictionary and use the dictionary for separation on the same original sources. These experiments can give us some insights into how the double dictionary is better than the single dictionary method.
 
 ## September 2020
+### 01/09
+Fangchen:
+1. Xhenis should verify if the recto-verso dictionaries correspond to the right recto-verso sources
+2. Xhenis can do some evaluation measure (SDR) within the iterations. For example, we can take a measure every 10 or 15 iterations for a total number of 100. Like this, we can see the variation of the SDR. 
+3. From the results presented by Xhenis, we see that for the first set of sources, the SDR improvement is not good (negative value). It is maybe because of a too simple mixing matrix. Xhenis can try with other mixing matrices.
+4. The ICA does not work when the sources are too close to Gaussian distribution. If we do first a DCT transform and perform the separation in the transformed domain, it seems that the sparsity-based method and ICA do not work either (at least for some pairs of sources) or have mediocre performance. So it's a good way to use plug-and-play methods for separation.
 
 ## October 2020
 
