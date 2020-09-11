@@ -230,6 +230,20 @@ Fangchen:
 3. From the results presented by Xhenis, we see that for the first set of sources, the SDR improvement is not good (negative value). It is maybe because of a too simple mixing matrix. Xhenis can try with other mixing matrices.
 4. The ICA does not work when the sources are too close to Gaussian distribution. If we do first a DCT transform and perform the separation in the transformed domain, it seems that the sparsity-based method and ICA do not work either (at least for some pairs of sources) or have mediocre performance. So it's a good way to use plug-and-play methods for separation.
 
+### 11/09
+Fangchen: 
+1. Xhenis measured the temporal SDR within the iterations, and we find out that the SDR first goes up then at a certain point it goes down. The reason for this behavior is unclear. I first think it had something to do with the decorrelation constraint but after several trials with the normalization constraint, different initializations, and different values of the sigma with the TV denoising method, the problem still exists.
+2. I think we can leave the problem for now and go on with other experiments. If we're not sure of the obtained SDR, then we can continue with several more iterations and see if the SDR changes dramatically or not.
+3. Xhenis checked the Euclidean distance between several estimated sources with different SDR values and found out that the Euclidean distance is relatively small even the difference in terms of SDR is large. She thinks that maybe SDR is not a good evaluation parameter in this case. I examined this issue by plotting the images for different SDR and see that the difference could be very subtle if the SDR is large. 
+4. I think the ideal case is to find cases where existing methods fail. For example, ICA can not work when the two sources are too close to Gaussian distribution. Getting the plug-and-play with Wavelet or TV denoiser is already our contribution.
+5. To show the advantages of the dictionary learning methods (single or double dictionaries), we could use some toy examples to prove the concept. But it's important to show the performance of the oracle dictionary case: we somehow get the oracle dictionaries and improve the performance in some extreme cases. It seems, for now, the set5 in the image_hard might be a good example since the double dictionary is better than the single dictionary which is then better than TV method.
+6. On my side, I already have some experiments that show the advantages of double and single dictionary methods.
+7. To show the performance of the oracle dictionary, we can do something like: we use synthesized images with are synthesized from a pre-learned dictionary with a fixed number of atoms. We use these images as original sources and use the same dictionary to do the projection during the separation. In this case, the dictionary-based method should be the best. Following the same logic, I think we can also show the advantages of the double dictionaries compared to the single dictionary method. Actually, this kind of experiments just show that the proposed algorithm can capture the assumptions that we have.
+
+
+
+
+
 ## October 2020
 
 ## November 2020
