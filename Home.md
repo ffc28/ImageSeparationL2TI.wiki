@@ -238,10 +238,14 @@ Fangchen:
 4. I think the ideal case is to find cases where existing methods fail. For example, ICA can not work when the two sources are too close to Gaussian distribution. Getting the plug-and-play with Wavelet or TV denoiser is already our contribution.
 5. To show the advantages of the dictionary learning methods (single or double dictionaries), we could use some toy examples to prove the concept. But it's important to show the performance of the oracle dictionary case: we somehow get the oracle dictionaries and improve the performance in some extreme cases. It seems, for now, the set5 in the image_hard might be a good example since the double dictionary is better than the single dictionary which is then better than TV method.
 6. On my side, I already have some experiments that show the advantages of double and single dictionary methods.
-7. To show the performance of the oracle dictionary, we can do something like: we use synthesized images with are synthesized from a pre-learned dictionary with a fixed number of atoms. We use these images as original sources and use the same dictionary to do the projection during the separation. In this case, the dictionary-based method should be the best. Following the same logic, I think we can also show the advantages of the double dictionaries compared to the single dictionary method. Actually, this kind of experiments just show that the proposed algorithm can capture the assumptions that we have.
+7. To show the performance of the oracle dictionary, we can do something like: we use synthesized images with are synthesized from a pre-learned dictionary with a fixed number of atoms. We use these images as original sources and use the same dictionary to do the projection during the separation. In this case, the dictionary-based method should be the best. Following the same logic, I think we can also show the advantages of the double dictionaries compared to the single dictionary method. Actually, this kind of experiment just shows that the proposed algorithm can capture the assumptions that we have.
 
-
-
+### 14/09
+Fangchen:
+1. I use the building and nature images to learn two very different dictionaries and in this case, the dictionary-based separation performs way better than the TV-based method, and better than the single dictionary case. Actually, I think the single dictionary is the same thing as the TV-based method which is based only on source separation but with no other information about the sources.
+2. This means if the two dictionaries are really different, the dictionary-based method should be a good choice.
+3. So the question is whether the flip and non-flip dictionaries are diverse enough to improve the performance compared to only statistic-based separation.
+4. Q1: Can we use some special document images to train special dictionaries that are diverse enough? Q2: With the trained dictionaries, can we do some special things to take advantage of the diversity in the dictionaries.
 
 
 ## October 2020
