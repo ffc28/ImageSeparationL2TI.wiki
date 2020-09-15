@@ -246,7 +246,7 @@ Fangchen:
 2. This means if the two dictionaries are really different, the dictionary-based method should be a good choice.
 3. So the question is whether the flip and non-flip dictionaries are diverse enough to improve the performance compared to only statistic-based separation.
 4. Q1: Can we use some special document images to train special dictionaries that are diverse enough? Q2: With the trained dictionaries, can we do some special things to take advantage of the diversity in the dictionaries.
-
+5. So the idea is that we have to exploit more the fact that we have recto-verso (flip-non flip) document images here.
 
 ## October 2020
 
