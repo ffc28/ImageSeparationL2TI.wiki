@@ -248,6 +248,13 @@ Fangchen:
 4. Q1: Can we use some special document images to train special dictionaries that are diverse enough? Q2: With the trained dictionaries, can we do some special things to take advantage of the diversity in the dictionaries.
 5. So the idea is that we have to exploit more the fact that we have recto-verso (flip-non flip) document images here.
 
+### 14/09
+Fangchen:
+1. The flip non-flip dictionaries trained with the current method maybe don't have enough differences to improve the separation. One simple idea is to learn dictionaries that are suitable for one (flip) class of images but not the other (non-flip). We have to find a proper way to do that.
+2. For now, we can also try with only one dictionary but flip the second source during the iterations. In this way, we are not exploiting the divergence between sources.
+
+
+
 ## October 2020
 
 ## November 2020
