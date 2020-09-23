@@ -255,6 +255,21 @@ Fangchen:
 3. I found out that the discriminative dictionary learning has a strong link with IVA. We will find out if there is already some existing work on it. And see if it can be applied to separation.
 4. For now, I think it's OK to only use one dictionary but with flipping in each iteration.
 
+### 23/09
+Xhenis:
+1. Xhenis presented the problem of the pic in the middle of the iterations with dictionary learning separation.  
+
+Azeddine:
+1. The separation problem is non-convex in natural. Is the alternating optimization the best way of solving the problem?
+2. SDR is used for 1d signal evaluation and for 2d images, we should of course use more adapted metrics for the evaluation. 
+3. Xhenis can try with SSIM in the spatial domain.
+4. To identify the origin of the behaviors of the pic, we can artificially add some randomness into the original images to see if the phenomenon still exists or not. It's a simple way to check the origin of the problem. Based on the same idea, we can try with some low-pass filters to filter out some high-frequency structures.
+5. It's a good idea to go for ICASSP2021.
+
+Fangchen:
+1. To solve the problem of the pic in the middle, it might due to the problem of the non-symmetric property of the estimated sources: one of the estimated sources could be very well estimated but not the other in the middle of the iterations.
+2. In other to avoid this issue, it's important to look at the evaluation of the estimated mixing matrix.
+
 ## October 2020
 
 ## November 2020
