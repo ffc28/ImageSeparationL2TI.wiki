@@ -204,7 +204,7 @@ Fangchen:
 
 ### 17/08:
 Fangchen:  
-1. Xhenis finds out through experiments that dictionary-learning can really capture the chirality of document images. Then theoretically, dictionary-learning based separation should be better than the wavelet method because the particular document image properties are learned through dictionary-learning and the double dictionary should be better than the single dictionary because the chirality is taken into account.
+1. Xhenis finds out through experiments that dictionary-learning can really capture the chirality of document images. Then theoretically, dictionary-learning-based separation should be better than the wavelet method because the particular document image properties are learned through dictionary-learning and the double dictionary should be better than the single dictionary because the chirality is taken into account.
 
 ### 19/08
 Xhenis:
@@ -236,7 +236,7 @@ Fangchen:
 2. I think we can leave the problem for now and go on with other experiments. If we're not sure of the obtained SDR, then we can continue with several more iterations and see if the SDR changes dramatically or not.
 3. Xhenis checked the Euclidean distance between several estimated sources with different SDR values and found out that the Euclidean distance is relatively small even the difference in terms of SDR is large. She thinks that maybe SDR is not a good evaluation parameter in this case. I examined this issue by plotting the images for different SDR and see that the difference could be very subtle if the SDR is large. 
 4. I think the ideal case is to find cases where existing methods fail. For example, ICA can not work when the two sources are too close to Gaussian distribution. Getting the plug-and-play with Wavelet or TV denoiser is already our contribution.
-5. To show the advantages of the dictionary learning methods (single or double dictionaries), we could use some toy examples to prove the concept. But it's important to show the performance of the oracle dictionary case: we somehow get the oracle dictionaries and improve the performance in some extreme cases. It seems, for now, the set5 in the image_hard might be a good example since the double dictionary is better than the single dictionary which is then better than TV method.
+5. To show the advantages of the dictionary learning methods (single or double dictionaries), we could use some toy examples to prove the concept. But it's important to show the performance of the oracle dictionary case: we somehow get the oracle dictionaries and improve the performance in some extreme cases. It seems, for now, the set5 in the image_hard might be a good example since the double dictionary is better than the single dictionary which is then better than the TV method.
 6. On my side, I already have some experiments that show the advantages of double and single dictionary methods.
 7. To show the performance of the oracle dictionary, we can do something like: we use synthesized images with are synthesized from a pre-learned dictionary with a fixed number of atoms. We use these images as original sources and use the same dictionary to do the projection during the separation. In this case, the dictionary-based method should be the best. Following the same logic, I think we can also show the advantages of the double dictionaries compared to the single dictionary method. Actually, this kind of experiment just shows that the proposed algorithm can capture the assumptions that we have.
 
@@ -264,11 +264,15 @@ Azeddine:
 2. SDR is used for 1d signal evaluation and for 2d images, we should of course use more adapted metrics for the evaluation. 
 3. Xhenis can try with SSIM in the spatial domain.
 4. To identify the origin of the behaviors of the pic, we can artificially add some randomness into the original images to see if the phenomenon still exists or not. It's a simple way to check the origin of the problem. Based on the same idea, we can try with some low-pass filters to filter out some high-frequency structures.
-5. It's a good idea to go for ICASSP2021.
+5. We can even try to evaluate the separation in each subband of after the wavelet transform.
+6. Does Tensor Decomposition has something to do with color image separation? 
+7. It's a good idea to go to ICASSP2021.
+8. Color image separation is a natural extension of what we do here.
 
 Fangchen:
 1. To solve the problem of the pic in the middle, it might due to the problem of the non-symmetric property of the estimated sources: one of the estimated sources could be very well estimated but not the other in the middle of the iterations.
 2. In other to avoid this issue, it's important to look at the evaluation of the estimated mixing matrix.
+3. We should also think about the good metric for document images
 
 ## October 2020
 
