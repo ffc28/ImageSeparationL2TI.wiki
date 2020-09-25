@@ -274,6 +274,12 @@ Fangchen:
 2. In other to avoid this issue, it's important to look at the evaluation of the estimated mixing matrix.
 3. We should also think about the good metric for document images
 
+### 25/09
+Fangchen:
+1. It seems the column normalization constrain is not enough for the Gaussian sources separation. The unitary constraint is necessary in this case. So one of our contributions is that we show that this plug-and-play, along with the unitary constraint of the separation matrix, can separate Gaussian sources. It's good.
+2. It would be perfect if we can emphasize our contributions to the flip and non-flip image separation. 
+
+
 ## October 2020
 
 ## November 2020
