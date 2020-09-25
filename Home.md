@@ -278,6 +278,8 @@ Fangchen:
 Fangchen:
 1. It seems the column normalization constrain is not enough for the Gaussian sources separation. The unitary constraint is necessary in this case. So one of our contributions is that we show that this plug-and-play, along with the unitary constraint of the separation matrix, can separate Gaussian sources. It's good.
 2. It would be perfect if we can emphasize our contributions to the flip and non-flip image separation. 
+3. I tried with a diagonal measure of the estimated matrix, and it seems that the pic in the middle in the iteration is due to the unsymmetrical property of the sources (the two sources are different energy), and it's, of course, linked to the used mixing matrix. In order to fully understand the pic of the measure SDR, we have to first answer the question: it seems that the whitening process can directly separate the sources if the two sources are close to Gaussian, with a simple mixing matrix.
+4. If the two sources are far from Gaussian, even with a simple mixing matrix, can whitening processing separate the sources?
 
 
 ## October 2020
