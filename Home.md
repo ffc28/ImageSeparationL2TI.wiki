@@ -299,6 +299,8 @@ Fangchen:
 3. It seems that Nonlocal mean and BM3D can both separate Gaussian sources. I think it would be interesting to try with really Gaussian sources with kurtosis extremely small. But we maybe don't want to try with random noise because there is no structure in them.
 4. The reason behind this is maybe that the penalty term in the existing denoising algorithms can very well capture the prior information of the source images. 
 5. The difference between the different denoising algorithms for separation might be subtle.
+6. "The sources cannot be Gaussian" is only true for ICA. Doing first a DCT transform and then using SCA can do the separation (the performance is not optimal). So this constraint is algorithm-dependent.
+7. It seems that for non-Gaussian sources, the final distance to the diagonal matrix is really small. For Gaussian sources, it seems that there is some bottom line that can't be broke. Why? Find out some references for this?
 
 
 ## October 2020
