@@ -281,14 +281,25 @@ Fangchen:
 3. I tried with a diagonal measure of the estimated matrix, and it seems that the pic in the middle in the iteration is due to the unsymmetrical property of the sources (the two sources are different energy), and it's, of course, linked to the used mixing matrix. In order to fully understand the pic of the measure SDR, we have to first answer the question: it seems that the whitening process can directly separate the sources if the two sources are close to Gaussian, with a simple mixing matrix.
 4. If the two sources are far from Gaussian, even with a simple mixing matrix, can whitening processing separate the sources?
 
-### 25/09
+### 28/09
+We had a discussion with Karim.
+
 Prof. Karim:
-1. It is important to test the P(S) (meaning the denoising step) using synthetic images and simple mixing matrix.
-2. If our goal is to focus only on the 2 sources case, then it would be more efficient to create an algorithm adapted to this case.
+1. It is important to test the P(S) (meaning the denoising step) using synthetic images and some simple mixing matrices.
+2. If our goal is to focus only on the 2 sources case, then it would be more efficient to create an algorithm adapted to this case. In two sources-two mixtures scenario, the mixing process and be seen as a rotation process where only one parameter is involved (the rotation angle).
+3. Whitening may not be always good. It might be a good idea to start with some unitary mixing matrices to avoid doing the whitening pre-processing.
 
 Prof. Azzedine:
-1. Create one scenario with 2 simple images (triangle, circle for example), mix them, separate them to test the algorithm.
-2. Create another scenario where you add blur and noise to the original sources before mixing them. This case would be more realistic. Test the separating algorithm. 
+1. Create one scenario with 2 simple images (triangle, circle for example), mix them, separate them to test the algorithm. It's a way to see if we have some problem in the code.
+2. Create another scenario where we add blur and noise to the original sources before mixing them. This case would be more realistic. Test the separating algorithm. 
+
+Fangchen:
+1. I think the one important question is when the whitening processing can separate the sources. My guess is that it happens when the mixing matrix is symmetric. This has nothing to do with the distribution of the sources.
+2. The distance to a diagonal matrix is a good measure to check the convergence. It's maybe important to show the two SDR values instead of the mean value.
+3. It seems that Nonlocal mean and BM3D can both separate Gaussian sources. I think it would be interesting to try with really Gaussian sources with kurtosis extremely small. But we maybe don't want to try with random noise because there is no structure in them.
+4. The reason behind this is maybe that the penalty term in the existing denoising algorithms can very well capture the prior information of the source images. 
+5. The difference between the different denoising algorithms for separation might be subtle.
+
 
 ## October 2020
 
