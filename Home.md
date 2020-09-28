@@ -281,6 +281,14 @@ Fangchen:
 3. I tried with a diagonal measure of the estimated matrix, and it seems that the pic in the middle in the iteration is due to the unsymmetrical property of the sources (the two sources are different energy), and it's, of course, linked to the used mixing matrix. In order to fully understand the pic of the measure SDR, we have to first answer the question: it seems that the whitening process can directly separate the sources if the two sources are close to Gaussian, with a simple mixing matrix.
 4. If the two sources are far from Gaussian, even with a simple mixing matrix, can whitening processing separate the sources?
 
+### 25/09
+Prof. Karim:
+1. It is important to test the P(S) (meaning the denoising step) using synthetic images and simple mixing matrix.
+2. If our goal is to focus only on the 2 sources case, then it would be more efficient to create an algorithm adapted to this case.
+
+Prof. Azzedine:
+1. Create one scenario with 2 simple images (triangle, circle for example), mix them, separate them to test the algorithm.
+2. Create another scenario where you add blur and noise to the original sources before mixing them. This case would be more realistic. Test the separating algorithm. 
 
 ## October 2020
 
