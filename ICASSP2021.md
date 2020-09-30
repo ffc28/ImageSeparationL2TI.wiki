@@ -1,1 +1,12 @@
-The note for the conference icassp2021
+## The note for the conference icassp2021
+- We consider the image separation problem in the determined scenarios with the linear stationary mixing model.
+- ICA methods use some higher-order statistics to search for independent components therefore can not work for Gaussian sources. We know that some image sources can be close to Gaussian distribution.
+- Another criterion for image separation in the literature is the sparsity (SCA, GMCA) in the spatial domain or some transformed domain (wavelet, DCT, etc).   
+- As an alternative to the independence criteria, the sparsity-based methods can work for Gaussian and non-Gaussian sources.
+- We show through the plug-and-play that other more sophisticated approaches that capture the image characteristics can also be used for separation, along with the decorrelation constraint.
+- We show the separation results by using Wavelet, TV, BM3D, and non-local mean denoiser. Wavelet and TV denoiser in the proposed framework is equivalent to some existing separation approaches. But BM3D and non-local mean denoiser have never been used for separation before. 
+- Compared to Wavelet and TV denoiser, BM3D and non-local (especially BM3D) lead to faster separation (in terms of the evaluation of the estimated mixing matrix).
+- We show the possibility of integrating some learning-based approaches in the framework. We show the results of using the dictionary-learning-based denoiser.  
+- The advantage of learning approaches is that they're naturally more adapted for a certain class of images.
+- We apply the proposed separation framework for the application of the old document restoration problem. 
+- The dictionary learning-based method for this problem is that it is more rapid, especially in hard mixing conditions.
