@@ -1,6 +1,6 @@
-## The note for the conference icassp2021
+## The note for the conference paper icassp2021:
 - We consider the image separation problem in the determined scenarios with the linear stationary mixing model.
-- ICA methods use some higher-order statistics to search for independent components therefore can not work for Gaussian sources. We know that some image sources can be close to Gaussian distribution.
+- ICA methods use some higher-order statistics to search for independent components, therefore, can not work for Gaussian sources. We know that some image sources can be close to Gaussian distribution.
 - Another criterion for image separation in the literature is the sparsity (SCA, GMCA) in the spatial domain or some transformed domain (wavelet, DCT, etc).   
 - As an alternative to the independence criteria, the sparsity-based methods can work for Gaussian and non-Gaussian sources.
 - We show through the plug-and-play that other more sophisticated approaches that capture the image characteristics can also be used for separation, along with the decorrelation constraint.
@@ -10,3 +10,9 @@
 - The advantage of learning approaches is that they're naturally more adapted for a certain class of images.
 - We apply the proposed separation framework for the application of the old document restoration problem. 
 - The dictionary learning-based method for this problem is that it is more rapid, especially in hard mixing conditions.
+
+## Experiments:
+- Illustration of the used denoisers: wavelet, TV, BM3D, Non-local mean, and dictionary-learning denoiser for old document with artificial Gaussian noise. We illustrate the smoothing effect when the chosen sigma is larger than the real one (or for clean images).
+- In the general cases (not limited to old document images), comparison of the used denoiser for separation task. The difference may be their convergence speed. These experiments can be performed using different mixing matrix with different mixing levels. Normally, when the mixing level is high, more iterations are needed.
+- For the document image problem, do we have extra constraints on the mixing matrix? If yes, in these particular conditions, we illustrate the separation performance of different denoisers. The difference may also be the convergence speed.
+
