@@ -15,4 +15,5 @@
 - Illustration of the used denoisers: wavelet, TV, BM3D, Non-local mean, and dictionary-learning denoiser for old document with artificial Gaussian noise. We illustrate the smoothing effect when the chosen sigma is larger than the real one (or for clean images).
 - In the general cases (not limited to old document images), comparison of the used denoiser for separation task. The difference may be their convergence speed. These experiments can be performed using different mixing matrix with different mixing levels. Normally, when the mixing level is high, more iterations are needed.
 - For the document image problem, do we have extra constraints on the mixing matrix? If yes, in these particular conditions, we illustrate the separation performance of different denoisers. The difference may also be the convergence speed.
+- For dictionary-learning denoiser, we can use only one dictionary. But we need to show that flipping one of the sources is better.
 
