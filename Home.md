@@ -305,21 +305,21 @@ Fangchen:
 
 ## October 2020
 
-### 08/10
+### 07/10
 Xhenis:
 1. I tried to understand the behavior of SSIM. I considered 2 cases. 
-2. Case 1: I take a text image, add noise, apply TV denoising and check SSIM. It behaves as expected: the SSIM between the original and noisy image is around 0.68. After denoising, SSIM increases to 0.72. 
-3. Case 2: I take 2 text images, I mix them using [1, 0.5], [0.5, 1], I whiten the mixtures, then I apply dictionary learning to separate them. At each of these steps I measure SSIM. At each step, the SSIM is extremely low or negative. The mixed image has an SSIM of -0.047; the Whitened Mixture 0.001 (eventhough visually, the sources are separated), the estimated image -0.000031 (visually, the final estimated image is of worse quality then the previous step, the whitened mixture).
-4.One possible reason of this beahviour could be the small data range in which these images lie, compared to the original image.
+2. Case 1: I take an example of a document image, add noise, apply the TV denoising, and check the SSIM. It behaves as expected: the SSIM between the original and noisy images is around 0.68. After denoising, SSIM increases to 0.72. 
+3. Case 2: I take 2 document images, mix them using [1, 0.5], [0.5, 1] as the mixing matrix, whiten the mixtures, and then apply the dictionary learning to separate them. At each of these steps, I measure the SSIM. At each step, the SSIM is extremely low or negative. The mixed image has an SSIM of -0.047; the Whitened Mixture 0.001 (even though visually, the sources are separated), the estimated image -0.000031 (visually, the final estimated image is of worse quality than the previous step, the whitened mixture).
+4.One possible reason for this behavior could be the small data range in which these images lie, compared to the original image.
 
-Prof. Beghdadi:
-1. Conduct more experiments. Use simplier images. Also, use different full reference measure other than SSIM (such as BIQE, VIF).
-2. Can we consider the mixture as a distortion? (In 1D the mixtures are not considered as distrotion, but in the 2D case we can? )
-3. Is there any mixing parameter that when it increases, the difficulty of the separability increases. Prof. Feng thinks that the angle of the rotation matrix of the mixing matrix can be this parameter. 
-4. Check if the SSIM I am using has parameters we can tune to give different weights to luminance, contrast, structure. Also, wavelet based SSIM could be a good idea.
+Prof. Azzedine:
+1. Conduct more experiments. Use simpler images. Also, use different full reference measures other than SSIM (such as BIQE, VIF).
+2. Can we consider the mixture as a distortion? (In 1D the mixtures are not considered as distortion, but in the 2D case we can? )
+3. Is there any mixing parameter that when it increases, the difficulty of the separability increases. Prof. Feng thinks that the angle of the rotation of the mixing matrix can be this parameter. 
+4. Check if the SSIM I am using has parameters we can tune to give different weights to luminance, contrast, structure. Also, wavelet-based SSIM could be a good idea.
 
 Prof. Feng:
-1. Understand how SSIM works, experiment on signals that have different scales. Maybe the abnormal behaviour lies there. 
+1. Understand how SSIM works, experiment on signals that have different scales. Maybe the abnormal behavior lies there. 
 2. For the rotation matrix, there are some cases we should not consider for the document images, namely theta for which the mixing matrix is negative.
 
 
