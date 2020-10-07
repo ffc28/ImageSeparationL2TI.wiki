@@ -309,7 +309,7 @@ Fangchen:
 Xhenis:
 1. I tried to understand the behavior of SSIM. I considered 2 cases. 
 2. Case 1: I take a text image, add noise, apply TV denoising and check SSIM. It behaves as expected: the SSIM between the original and noisy image is around 0.68. After denoising, SSIM increases to 0.72. 
-3. Case 2: I take 2 text images, I mix them using [[1, 0.5], [0.5, 1]], I whiten the mixtures, then I apply dictionary learning to separate them. At each of these steps I measure SSIM. At each step, the SSIM is extremely low or negative. The mixed image has an SSIM of -0.047; the Whitened Mixture 0.001 (eventhough visually, the sources are separated), the estimated image -0.000031 (visually, the final estimated image is of worse quality then the previous step, the whitened mixture).
+3. Case 2: I take 2 text images, I mix them using [1, 0.5], [0.5, 1], I whiten the mixtures, then I apply dictionary learning to separate them. At each of these steps I measure SSIM. At each step, the SSIM is extremely low or negative. The mixed image has an SSIM of -0.047; the Whitened Mixture 0.001 (eventhough visually, the sources are separated), the estimated image -0.000031 (visually, the final estimated image is of worse quality then the previous step, the whitened mixture).
 4.One possible reason of this beahviour could be the small data range in which these images lie, compared to the original image.
 
 Prof. Beghdadi:
@@ -320,7 +320,7 @@ Prof. Beghdadi:
 
 Prof. Feng:
 1. Understand how SSIM works, experiment on signals that have different scales. Maybe the abnormal behaviour lies there. 
-2. For the rotation matrix, there are some cases we should not consider for the document images, namely \theta for which the mixing matrix is negative.
+2. For the rotation matrix, there are some cases we should not consider for the document images, namely theta for which the mixing matrix is negative.
 
 
 ## November 2020
