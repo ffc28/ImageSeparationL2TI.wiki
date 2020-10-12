@@ -17,3 +17,25 @@
 - For the document image problem, do we have extra constraints on the mixing matrix? If yes, in these particular conditions, we illustrate the separation performance of different denoisers. The difference may also be the convergence speed.
 - For dictionary-learning denoiser, we can use only one dictionary. But we need to show that flipping one of the sources is better.
 
+## Concrete experiments for the paper:
+### Illustration: Mixed document images and separation results of one of the proposed method (e.g. dictionary-learning) in the first iterations.
+
+### Xp1: The choosing of sigma
+- For one method (e.g. BM3D)
+- Use different fixed sigma (the value doesn't change from the beginning to the end) and do the comparison.
+- Compare also with variant sigma (the value changes from big to small)
+- We evaluate the separation as a function of the iterations (concentrate on the first few iterations). Evaluation method: mixing matrix evaluation, SSIM, etc
+- In the end, we fix the strategy of choosing sigma
+
+### Xp2: Different mixing angle
+- We compare between the different angles of mixing in a general case (not limited document images)
+- We stick to one separation method (e.g. BM3D)
+- We evaluate the separation as a function of the iterations
+
+### Xp3: Document image separation
+- We choose one fixed mixing angle adapted to document images
+- We fix the sigma strategy
+- We evaluate the separation as a function of the iterations
+- We compare between different methods (Wavelet, TV, BM3D, Nonlocal, dictionary-learning flip and non-flip)
+
+
