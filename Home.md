@@ -1,6 +1,6 @@
 Welcome to the ImageSeparationL2TI wiki!
 
-This is the note (wiki) for the internship of Xhenis 
+This is the note (wiki) for Xhenis's internship. 
 
 - An available dataset for old documents online: https://www.isos.dias.ie/english/index.html
 - https://scikit-learn.org/stable/index.html
@@ -59,7 +59,7 @@ Fangchen:
 ### 08/06:
 Fangchen: 
 1. With Xhenis, we talked about the BCD (PALM) algorithm and the dictionary learning algorithm.
-2. We can use the ICA measurement to measure the independence level of old documents which is a big motivation of using the sparsity-based method.
+2. We can use the ICA measurement to measure the independence level of old documents which is a big motivation for using the sparsity-based method.
 3. We can compare the naive (sparsity in the spatial domain of images) sparse method with ICA to see the difference.
 4. We can start to use a dictionary learning package to learn some toy dictionary and to see if the implementation is realizable or not.
 5. We talked about the Bayesian interpretation of the l2-l1 minimization problem.
@@ -322,6 +322,14 @@ Prof. Feng:
 1. Understand how SSIM works, experiment on signals that have different scales. Maybe the abnormal behavior lies there. 
 2. For the rotation matrix, there are some cases we should not consider for the document images, namely theta for which the mixing matrix is negative.
 
+### 07/10
+Fangchen: 
+1. For the SSIM, for now, we can only compare the original image between the degraded version with an additive distortion. Therefore, when using this measure for the separation task, we need to normalize the mixing coefficient before the original image to meet the above condition.
+2. For our experiments presented for ICASSP2021, we can record every measurement that we want, but in the paper, we have to choose the measurement which can help us sell the proposed ideas.
+3. Xhenis can use this "normalized" SSIM to see the evaluation of the separation methods. Normally, BM3D, Nonlocal, and dictionary learning methods are faster in terms of the used iterations.
+
+Xhenis:
+1. Xhenis tried with other quality measurements (e.g. Multi-scale SSIM).
 
 ## November 2020
 
