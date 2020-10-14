@@ -36,6 +36,6 @@
 - We choose one fixed mixing angle adapted to document images
 - We fix the sigma strategy
 - We evaluate the separation as a function of the iterations
-- We compare between different methods (Wavelet, TV, BM3D, Nonlocal, dictionary-learning flip and non-flip)
+- We compare between different methods (ICA, SCA, Wavelet, TV, BM3D, Nonlocal, dictionary-learning flip and non-flip)
 
 
