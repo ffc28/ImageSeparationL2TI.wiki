@@ -322,7 +322,7 @@ Prof. Feng:
 1. Understand how SSIM works, experiment on signals that have different scales. Maybe the abnormal behavior lies there. 
 2. For the rotation matrix, there are some cases we should not consider for the document images, namely theta for which the mixing matrix is negative.
 
-### 07/10
+### 12/10
 Fangchen: 
 1. For the SSIM, for now, we can only compare the original image between the degraded version with an additive distortion. Therefore, when using this measure for the separation task, we need to normalize the mixing coefficient before the original image to meet the above condition.
 2. For our experiments presented for ICASSP2021, we can record every measurement that we want, but in the paper, we have to choose the measurement which can help us sell the proposed ideas.
