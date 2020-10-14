@@ -16,7 +16,7 @@ Fangchen:
 3. We can start with the document restoration in which some research works are going on. Two things important: a) the mixing model, pay attention to the fact that the pixels are positive. b) Independent Assumption: I don't know if the image sources recto-verso are independent or not.
 4. We can begin with a "Fake" mixing model (mixing of one block of images without mean value) to test the independent assumption
 5. Then we'll do something with the mixing model. Maybe this problem is easy.
-6. Why are the two source components correlated? Decomposition into a specific dictionary can reduce independency? This can also include the learning process for Xhenis.
+6. Why are the two source components correlated? Decomposition into a specific dictionary can reduce independence? This can also include the learning process for Xhenis.
 7. For the de-smoking problem, the first idea is to put it into the frame of multichannel separation: several blocks or several frames of video with the hypothesis that smoking is varying slowly.
 
 ### 26/05:
@@ -81,8 +81,8 @@ Fangchen:
 
 ### 17/06:
 Azeddine: 
-1. Xhenis should make a plan of the internship as a function of the defense date etc.
-2. Measuring the quality of an image is different from measuring the separation performance. We should concentrate on the similarity between the original source images and the estimated one.
+1. Xhenis should make a plan for the internship as a function of the defense date etc.
+2. Measuring the quality of an image is different from measuring the separation performance. We should concentrate on the similarity between the source images and the estimated one.
 3. Xhenis'll prepare a presentation (some pages of slides) to present what she does during the week. This can be done once two weeks. This will help Xhenis to better organize the internship.
 4. For ICA, we should start with simple examples (some source images that we know are independent) to see the efficiency of the FastICA or ICA method. 
 5. At the same time, we can try to use the block methods to test the FastICA. Dividing the images into blocks is a good way to break the dependency between the images so that we can vectorize them.
@@ -103,7 +103,7 @@ Fangchen:
 Azeddine: 
 1. For the plan of Xhenis, it does not mean that we should not do any investigation during the experimenting phase. This should be flexible
 2. Xhenis send the link of the timeline to everyone.
-3. Fangchen should send everyone a plan of the day before the meeting
+3. Fangchen should send everyone a plan for the day before the meeting
 4. The package RDC is maybe for some random signals. Does it mean anything for determinist signals? We should know how it functions before using it.
 5. We don't usually change the sampling rate. When we want to change the number of samples, we change the scale of the signal.
 6. Xhenis can try the following: start with one signal and then get another dependent signal and see the performance of ICA.
@@ -119,7 +119,7 @@ Xhenis:
 ### 30/06:
 Fangchen: 
 1. The first experiment shows that diving the images into patches is not a bad idea for separation: the separation performance (SDR) with the whole image is less than the patch method.
-2. In order to make sure of all this, we have to try with different mixing matrix, different document images, different non-linearity, and eventually different method
+2. To make sure of all this, we have to try with different mixing matrix, different document images, different non-linearity, and eventually different method
 3. I can code the sparsity-based method and compare it with FastICA for with/without patch settings
 4. The permutation alignment is important: for now, we're using oracle permutation. In practice, we can either use the estimated mixing matrix or the estimated sources to perform the permutation
 5. The scaling ambiguity could be difficult. But I think it can be solved based on some assumptions of the mixing matrix (e.g. the first element of the mixing matrix should be 1, or the sum of each column is 1, to verify) 
@@ -220,7 +220,7 @@ Azeddine:
 
 Fangchen:
 1. Kurtosis has a strong link with the separation process (it's the core idea of ICA). The kurtosis of the mixed source (in the spatial domain) should be closer to zero (it means that the distribution is close to Gaussian) than the original sources (and the estimated sources). Can kurtosis be one of the statistical measures of the separation?
-2. We can, of course, increase the number of images to learn a better dictionary, but one possible way to avoid the high computational cost is to use the oracle dictionary: we train the dictionary and use the dictionary for separation on the same original sources. These experiments can give us some insights into how the double dictionary is better than the single dictionary method.
+2. We can, of course, increase the number of images to learn a better dictionary, but one possible way to avoid the high computational cost is to use the oracle dictionary: we train the dictionary and use the dictionary for separation of the same original sources. These experiments can give us some insights into how the double dictionary is better than the single dictionary method.
 
 ## September 2020
 ### 01/09
@@ -300,7 +300,7 @@ Fangchen:
 4. The reason behind this is maybe that the penalty term in the existing denoising algorithms can very well capture the prior information of the source images. 
 5. The difference between the different denoising algorithms for separation might be subtle.
 6. "The sources cannot be Gaussian" is only true for ICA. Doing first a DCT transform and then using SCA can do the separation (the performance is not optimal). So this constraint is algorithm-dependent.
-7. It seems that for non-Gaussian sources, the final distance to the diagonal matrix is really small. For Gaussian sources, it seems that there is some bottom line that can't be broke. Why? Find out some references for this?
+7. It seems that for non-Gaussian sources, the final distance to the diagonal matrix is really small. For Gaussian sources, it seems that there is some bottom line that can't be broken. Why? Find out some references for this?
 
 
 ## October 2020
@@ -330,6 +330,12 @@ Fangchen:
 
 Xhenis:
 1. Xhenis tried with other quality measurements (e.g. Multi-scale SSIM).
+
+### 13/10
+Fangchen:
+1. Xhenis shows the separation performance of TV with different weighting parameters. The evaluation of the estimated demixing matrix is good, but there is some problem with the SSIM because of the permutation and the scaling ambiguity.
+
+
 
 ## November 2020
 
