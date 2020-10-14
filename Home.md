@@ -335,7 +335,21 @@ Xhenis:
 Fangchen:
 1. Xhenis shows the separation performance of TV with different weighting parameters. The evaluation of the estimated demixing matrix is good, but there is some problem with the SSIM because of the permutation and the scaling ambiguity.
 
+### 14/10
+Azeddine:
+1. SSIM is not a suitable measure for simple images. When we divide the images into blocks, we may encounter zeros mean and zero variance cases which can make the final value of SSIM very biased. For simple images, MSE and PSNR may be better than SSIM.
+2. To avoid this problem, we can try with images with additive Gaussian noise and some blur effects.
+3. The evaluation methods are for 1d signals are in general not suitable for 2d images. 
+4. For the conference paper, in the Introduction part, we talk about the general context, motivations, state-of-the-art methods, main contributions, and the structure of the paper.
+5. We then talk about the proposed approaches and concentrate on document image restoration.
+6. In the experiment part, we should illustrate at least 3 pairs of document images and some other natural images to should that the proposed approaches are not limited to document images.
+7. In the conclusion part, we should not repeat the Abstract but have some concluding remarks and open to perspectives.
 
+Fangchen:
+1. For determined noiseless separation, we only estimate the separation matrix, and the estimated sources are obtained by multiplying the separation matrix to the mixtures.
+2. The whitening process can do the separation when the mixing matrix is easy in terms of the rotation angle. 
+3. In the experiments, we should exploit the separation results of the proposed approaches with different parameters in the algorithms. We should try with different rotation angles of the mixing matrix. 
+4. Then for the document image restoration, the extra constraint of the mixing matrix (positivity constraint) reduces the range of the possible rotation angle.
 
 ## November 2020
 
