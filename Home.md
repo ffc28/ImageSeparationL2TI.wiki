@@ -351,6 +351,12 @@ Fangchen:
 3. In the experiments, we should exploit the separation results of the proposed approaches with different parameters in the algorithms. We should try with different rotation angles of the mixing matrix. 
 4. Then for the document image restoration, the extra constraint of the mixing matrix (positivity constraint) reduces the range of the possible rotation angle.
 
+### 16/10
+Fangchen:
+1. According to Xhenis's experiments, SSIM is a better measure than SDR for image separation. For example, for different rotation angles, SSIM clearly reveals the better separation (bigger SSIM) for easy mixtures (small rotation angle) and worse separation for difficulty mixtures.
+2. BM3D and Nonlocal means are two denoisers that exploit non-local characteristics of images, and they lead to very fast separation (in terms of the estimated matrix). It's an important observation and could be one of the contributions of the paper.
+3. Dictionary-learning doesn't have very good denoising performance here. Therefore it performs worse than BM3D and Nonlocal mean with or without flipping the image when we consider the real document mixing condition (positivity of the mixing matrix). Maybe we will use other dictionary learning methods?   
+
 ## November 2020
 
 ## December 2020
