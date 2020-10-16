@@ -355,7 +355,7 @@ Fangchen:
 Fangchen:
 1. According to Xhenis's experiments, SSIM is a better measure than SDR for image separation. For example, for different rotation angles, SSIM clearly reveals the better separation (bigger SSIM) for easy mixtures (small rotation angle) and worse separation for difficulty mixtures.
 2. BM3D and Nonlocal means are two denoisers that exploit non-local characteristics of images, and they lead to very fast separation (in terms of the estimated matrix). It's an important observation and could be one of the contributions of the paper.
-3. Dictionary-learning doesn't have very good denoising performance here. Therefore it performs worse than BM3D and Nonlocal mean with or without flipping the image when we consider the real document mixing condition (positivity of the mixing matrix). Maybe we will use other dictionary learning methods?   
+3. Dictionary-learning doesn't have very good denoising performance here. Therefore it performs worse than BM3D and Nonlocal mean with or without flipping the image when we consider the real document mixing condition (positivity of the mixing matrix). Maybe we will use other dictionary learning methods? Or we can play with the parameters of the dictionary-learning method (the size of the dictionary, the value of the weigh, etc)?  
 
 ## November 2020
 
