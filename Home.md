@@ -123,7 +123,7 @@ Fangchen:
 3. I can code the sparsity-based method and compare it with FastICA for with/without patch settings
 4. The permutation alignment is important: for now, we're using oracle permutation. In practice, we can either use the estimated mixing matrix or the estimated sources to perform the permutation
 5. The scaling ambiguity could be difficult. But I think it can be solved based on some assumptions of the mixing matrix (e.g. the first element of the mixing matrix should be 1, or the sum of each column is 1, to verify) 
-6. For now, we're using the instantaneous mixing process. Later on, we can try with a non-linear mixing process (paper: Low-quality document image modeling and enhancement). For me, the patch method could be much better in this setting.
+6. For now, we're using the instantaneous mixing process. Later on, we can try a non-linear mixing process (paper: Low-quality document image modeling and enhancement). For me, the patch method could be much better in this setting.
 7. I don't think there're other papers about this patch issue for separation problems. To verify!
 
 	
@@ -252,7 +252,7 @@ Fangchen:
 Fangchen:
 1. The flip non-flip dictionaries trained with the current method maybe don't have enough differences to improve the separation. One simple idea is to learn dictionaries that are suitable for one (flip) class of images but not the other (non-flip). We have to find a proper way to do that.
 2. For now, we can also try with only one dictionary but flip the second source during the iterations. In this way, we are not exploiting the divergence between sources.
-3. I found out that the discriminative dictionary learning has a strong link with IVA. We will find out if there is already some existing work on it. And see if it can be applied to separation.
+3. I found out that discriminative dictionary learning has a strong link with IVA. We will find out if there is already some existing work on it. And see if it can be applied to separation.
 4. For now, I think it's OK to only use one dictionary but with flipping in each iteration.
 
 ### 23/09
@@ -260,11 +260,11 @@ Xhenis:
 1. Xhenis presented the problem of the pic in the middle of the iterations with dictionary learning separation.  
 
 Azeddine:
-1. The separation problem is non-convex in natural. Is the alternating optimization the best way of solving the problem?
+1. The separation problem is non-convex in natural. Is alternating optimization the best way of solving the problem?
 2. SDR is used for 1d signal evaluation and for 2d images, we should of course use more adapted metrics for the evaluation. 
 3. Xhenis can try with SSIM in the spatial domain.
 4. To identify the origin of the behaviors of the pic, we can artificially add some randomness into the original images to see if the phenomenon still exists or not. It's a simple way to check the origin of the problem. Based on the same idea, we can try with some low-pass filters to filter out some high-frequency structures.
-5. We can even try to evaluate the separation in each subband of after the wavelet transform.
+5. We can even try to evaluate the separation in each subband after the wavelet transform.
 6. Does Tensor Decomposition has something to do with color image separation? 
 7. It's a good idea to go to ICASSP2021.
 8. Color image separation is a natural extension of what we do here.
@@ -357,6 +357,16 @@ Fangchen:
 2. BM3D and Nonlocal means are two denoisers that exploit non-local characteristics of images, and they lead to very fast separation (in terms of the estimated matrix). It's an important observation and could be one of the contributions of the paper.
 3. Dictionary-learning doesn't have very good denoising performance here. Therefore it performs worse than BM3D and Nonlocal mean with or without flipping the image when we consider the real document mixing condition (positivity of the mixing matrix). Maybe we will use other dictionary learning methods? Or we can play with the parameters of the dictionary-learning method (the size of the dictionary, the value of the weigh, etc)?  
 4. I changed the dataset based on which we learn the dictionary: I apply BM3D and/or Nonlocal mean denoiser with proper sigma, and I then learn the dictionary from the denoised dataset to do the separation. The result is comparable with the results of BM3D or Nonlocal.
+
+### 26/10
+Fangchen:
+1. After the paper of ICASSP2021, Xhenis concentrates on the report now. The deadline for the report and the slides is 16 November.
+2. Xhenis can use all the available materials (the monthly reports, the note of Notion, the ICASSP paper, and this note). 
+3. After the report, Xhenis can work on the color image separation and more advanced image quality evaluation. 
+4. All in a larger point of view, we could start to do some investigations on medical imaging.
+5. On the research side, we can investigate more on dictionary learning and maybe VGG network.
+
+
 
 ## November 2020
 
