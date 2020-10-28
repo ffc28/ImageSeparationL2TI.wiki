@@ -366,7 +366,11 @@ Fangchen:
 4. All in a larger point of view, we could start to do some investigations on medical imaging.
 5. On the research side, we can investigate more on dictionary learning and maybe VGG network.
 
-
+### 28/10
+1. I should adapt the structure of the report. Add Problem Statement, Motivation, Challenges in Introduction. Rename 'Mathematical Model'. Add 'Theoretical background' as a section.
+2. Add a small description of the Lab. 
+3. Justify why I did not address the application of medical images.
+4. We should aim for the journal paper. The work on the report will be very useful. Although we need to be more convincing (more experiments on different sets, other metrics for evaluation).
 
 ## November 2020
 
