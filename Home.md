@@ -260,7 +260,7 @@ Xhenis:
 1. Xhenis presented the problem of the pic in the middle of the iterations with dictionary learning separation.  
 
 Azeddine:
-1. The separation problem is non-convex in natural. Is alternating optimization the best way of solving the problem?
+1. The separation problem is non-convex in nature. Is alternating optimization the best way of solving the problem?
 2. SDR is used for 1d signal evaluation and for 2d images, we should of course use more adapted metrics for the evaluation. 
 3. Xhenis can try with SSIM in the spatial domain.
 4. To identify the origin of the behaviors of the pic, we can artificially add some randomness into the original images to see if the phenomenon still exists or not. It's a simple way to check the origin of the problem. Based on the same idea, we can try with some low-pass filters to filter out some high-frequency structures.
@@ -353,7 +353,7 @@ Fangchen:
 
 ### 16/10
 Fangchen:
-1. According to Xhenis's experiments, SSIM is a better measure than SDR for image separation. For example, for different rotation angles, SSIM clearly reveals the better separation (bigger SSIM) for easy mixtures (small rotation angle) and worse separation for difficulty mixtures.
+1. According to Xhenis's experiments, SSIM is a better measure than SDR for image separation. For example, for different rotation angles, SSIM clearly reveals the better separation (bigger SSIM) for easy mixtures (small rotation angle) and worse separation for difficult mixtures.
 2. BM3D and Nonlocal means are two denoisers that exploit non-local characteristics of images, and they lead to very fast separation (in terms of the estimated matrix). It's an important observation and could be one of the contributions of the paper.
 3. Dictionary-learning doesn't have very good denoising performance here. Therefore it performs worse than BM3D and Nonlocal mean with or without flipping the image when we consider the real document mixing condition (positivity of the mixing matrix). Maybe we will use other dictionary learning methods? Or we can play with the parameters of the dictionary-learning method (the size of the dictionary, the value of the weigh, etc)?  
 4. I changed the dataset based on which we learn the dictionary: I apply BM3D and/or Nonlocal mean denoiser with proper sigma, and I then learn the dictionary from the denoised dataset to do the separation. The result is comparable with the results of BM3D or Nonlocal.
@@ -364,7 +364,7 @@ Fangchen:
 2. Xhenis can use all the available materials (the monthly reports, the note of Notion, the ICASSP paper, and this note). 
 3. After the report, Xhenis can work on the color image separation and more advanced image quality evaluation. 
 4. All in a larger point of view, we could start to do some investigations on medical imaging.
-5. On the research side, we can investigate more on dictionary learning and maybe VGG network.
+5. On the research side, we can investigate more on dictionary learning and maybe the VGG network.
 
 ### 28/10
 1. I should adapt the structure of the report. Add Problem Statement, Motivation, Challenges in Introduction. Rename 'Mathematical Model'. Add 'Theoretical background' as a section.
@@ -373,5 +373,16 @@ Fangchen:
 4. We should aim for the journal paper. The work on the report will be very useful. Although we need to be more convincing (more experiments on different sets, other metrics for evaluation).
 
 ## November 2020
+
+### 12/11
+Azeddine:
+1. For the Ph.D. position, Prof. Faouzi Alaya Cheikh is applying a project that can potentially have the full grant. But we still going to apply for the semi-grand of USPN.
+2. The stay of Norway-France can be discussed later for the Ph.D. position.
+3. For the proposal, Xhenis should put Prof. Faouzi Alaya Cheikh as one of the co-supervisors. She should also complete the proposal. The research direction is so far too short and Xhenis should better explain the approach and the motivation behind it. She will also make the work plan (e.g. targeted conferences and journals) as shown in the previous proposals.
+4. For the master report, Xhenis can add more mathematical details about the denoising methods to show her skills related to applied mathematics which can also break the monotony of the report. Xhenis will also put important things about each notion such that the report becomes more pedagogical.  
+5. We should have more regular meetings each week. We will first of all have a meeting next Monday. We will then discuss what to do in the last three weeks.
+
+
+
 
 ## December 2020
