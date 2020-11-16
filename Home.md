@@ -385,6 +385,14 @@ Azeddine:
 5. We should have more regular meetings each week. We will first of all have a meeting next Monday. We will then discuss what to do in the last three weeks.
 
 
+### 16/11
+During today's meeting, possible directions for the continuance of the internship were proposed:
+1. Extend the research on color images.
+2. Extend the experiments (using more images, more metrics to assess the quality of the separation, compare to previous state-of-the-art methods), in order to aim for a journal paper.
+3. Propose a no-reference IQA, so we could potentially use real (non-synthesized) image mixtures for our algorithm.
 
+A study of the current state-of-the-art methods for these cases should be conduct.
+
+Also, a possible extension of the internship until January was discussed. Mr. Beghdadi will check which documents and needed for this procedure.
 
 ## December 2020
