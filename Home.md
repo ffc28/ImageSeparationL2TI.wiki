@@ -37,7 +37,7 @@ I had a reunion with Xhenis where we discussed the paper blind separation for do
 1. The sum-row-to-one constrain of the mixing matrix is just to satisfy the interval of the mixtures and the sources. However, it can not remove the scaling ambiguity.
 2. My guess why they use this positivity constrain of the sources is due to the non-linear mixing model. We've to find a way to verify if the local linear model is correct for zero-mean sources.
 3. We want to investigate the correlation condition of the real sources. Xhenis thinks that the real sources could be naturally correlated (not just because they're not zero-mean).
-4. For image containing documents, do we have a saturation problem? I guess it's not like audio signals
+4. For images containing documents, do we have a saturation problem? I guess it's not like audio signals
 
 ### 29/05:
 Fangchen: 
@@ -82,8 +82,8 @@ Fangchen:
 ### 17/06:
 Azeddine: 
 1. Xhenis should make a plan for the internship as a function of the defense date etc.
-2. Measuring the quality of an image is different from measuring the separation performance. We should concentrate on the similarity between the source images and the estimated one.
-3. Xhenis'll prepare a presentation (some pages of slides) to present what she does during the week. This can be done once two weeks. This will help Xhenis to better organize the internship.
+2. Measuring the quality of an image is different from measuring the separation performance. We should concentrate on the similarity between the source images and the estimated ones.
+3. Xhenis'll prepare a presentation (some pages of slides) to present what she does during the week. This can be done once in two weeks. This will help Xhenis to better organize the internship.
 4. For ICA, we should start with simple examples (some source images that we know are independent) to see the efficiency of the FastICA or ICA method. 
 5. At the same time, we can try to use the block methods to test the FastICA. Dividing the images into blocks is a good way to break the dependency between the images so that we can vectorize them.
 
@@ -142,7 +142,7 @@ Fangchen:
 2. RDC is suitable for random signals like images or audio, not determinist signals
 3. The patch methods should be much better if we're considering the non-stationary and non-linear mixing model. I'll take a look and try to code the two models
 4. But we have to know why the non-stationary and non-linear mixing model can be linearly approximated in a small region.
-5. The non-stationarity of images can be dealt with the DCT or dictionary-based methods in which a small patch is used. But at the same time, the mixing matrix is not relaxed.
+5. The non-stationarity of images can be dealt with with the DCT or dictionary-based methods in which a small patch is used. But at the same time, the mixing matrix is not relaxed.
 6. The advantage of sparsity and dictionary-based methods is that they can deal with correlated images.
 7. Maybe we can stick to the linear model for synthesized mixtures and patch methods for real-world images?
 
@@ -228,7 +228,7 @@ Fangchen:
 1. Xhenis should verify if the recto-verso dictionaries correspond to the right recto-verso sources
 2. Xhenis can do some evaluation measure (SDR) within the iterations. For example, we can take a measure every 10 or 15 iterations for a total number of 100. Like this, we can see the variation of the SDR. 
 3. From the results presented by Xhenis, we see that for the first set of sources, the SDR improvement is not good (negative value). It is maybe because of a too simple mixing matrix. Xhenis can try with other mixing matrices.
-4. The ICA does not work when the sources are too close to Gaussian distribution. If we do first a DCT transform and perform the separation in the transformed domain, it seems that the sparsity-based method and ICA do not work either (at least for some pairs of sources) or have mediocre performance. So it's a good way to use plug-and-play methods for separation.
+4. The ICA does not work when the sources are too close to the Gaussian distribution. If we do first a DCT transform and perform the separation in the transformed domain, it seems that the sparsity-based method and ICA do not work either (at least for some pairs of sources) or have mediocre performance. So it's a good way to use plug-and-play methods for separation.
 
 ### 11/09
 Fangchen: 
@@ -296,7 +296,7 @@ Prof. Azzedine:
 Fangchen:
 1. I think the one important question is when the whitening processing can separate the sources. My guess is that it happens when the mixing matrix is symmetric. This has nothing to do with the distribution of the sources.
 2. The distance to a diagonal matrix is a good measure to check the convergence. It's maybe important to show the two SDR values instead of the mean value.
-3. It seems that Nonlocal mean and BM3D can both separate Gaussian sources. I think it would be interesting to try with really Gaussian sources with kurtosis extremely small. But we maybe don't want to try with random noise because there is no structure in them.
+3. It seems that the Nonlocal mean and BM3D can both separate Gaussian sources. I think it would be interesting to try with really Gaussian sources with kurtosis extremely small. But we maybe don't want to try with random noise because there is no structure in them.
 4. The reason behind this is maybe that the penalty term in the existing denoising algorithms can very well capture the prior information of the source images. 
 5. The difference between the different denoising algorithms for separation might be subtle.
 6. "The sources cannot be Gaussian" is only true for ICA. Doing first a DCT transform and then using SCA can do the separation (the performance is not optimal). So this constraint is algorithm-dependent.
@@ -391,8 +391,23 @@ During today's meeting, possible directions for the continuance of the internshi
 2. Extend the experiments (using more images, more metrics to assess the quality of the separation, compare to previous state-of-the-art methods), in order to aim for a journal paper.
 3. Propose a no-reference IQA, so we could potentially use real (non-synthesized) image mixtures for our algorithm.
 
-A study of the current state-of-the-art methods for these cases should be conduct.
+A study of the current state-of-the-art methods for these cases should be conducted.
 
 Also, a possible extension of the internship until January was discussed. Mr. Beghdadi will check which documents and needed for this procedure.
 
+### 20/11
+Administration:
+1. Azeddine asks for information about the project in Norway.
+2. Xhenis asks for information about the "convention de stage"
+3. If Xhenis can not continue as an intern, she can be recruited as a part-time engineer assistant. The part-time is only for salary purposes in the remote working scenario.
+
+Color image:
+1. Xhenis mentioned something about RGBA channels. What is this A channel? What does the function Imageshow do for RGBA images?
+2. There are very few references about color image separation which is good news because we are on a very new path of research.
+3. However, we can always get inspired by other color image processing problems such as segmentation and restoration where the color space HSV and LAB are usually used.
+4. As in the acquisition step, the color images are captured in RGB spaces, it's a natural idea to start investigations on RGB channels.
+5. Working independently in each channel (RGB) is highly questionable as images are usually very correlated in these channels. Actually, the work on the different color space aim at "decorrelate" these channels.
+6. Besides the bibliographic study, Xhenis can start doing some experiments with mixtures in RGB space and separation in different color spaces. These studies can give us insights into the performance of different color spaces in terms of the separation property.
+
+ 
 ## December 2020
