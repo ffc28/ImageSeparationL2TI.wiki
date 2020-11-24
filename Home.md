@@ -411,3 +411,15 @@ Color image:
 
  
 ## December 2020
+
+### 24/11
+Administration:
+1. Xhenis talked to the administration office of the university and they informed her that it is not legal to extend an internship contract. So an option would be to hire her as a part time assistant engineer. Possible start in January.
+2. Mr. Beghdadi will discuss the possibility to do a CIFRE with subject in blind color image separation (possible application to mammography).
+3. Meanwhile Xhenis asked Mr. Feng and Mr. Beghdadi for recommendation letters to help her in the job search.
+
+Color image:
+1. Xhenis presented slides on color old documents and the separation on different channels using RGB and HSV color space.
+2. Problems with scaling ambiguity and display of the images in their respective  channels.
+3. Xhenis needs to do a tutorial on color spaces and see which color spaces are more appropriate in segmentation, image quality enhancement (denoising, contrast enhancement). Add 'color section' accordingly to the ICASSP paper.
+4. Eventually some comparison between previous existing methods and our method for BSS should be made, if we want to aim for journal paper.
