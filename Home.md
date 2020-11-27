@@ -410,16 +410,29 @@ Color image:
 6. Besides the bibliographic study, Xhenis can start doing some experiments with mixtures in RGB space and separation in different color spaces. These studies can give us insights into the performance of different color spaces in terms of the separation property.
 
  
-## December 2020
-
 ### 24/11
 Administration:
-1. Xhenis talked to the administration office of the university and they informed her that it is not legal to extend an internship contract. So an option would be to hire her as a part time assistant engineer. Possible start in January.
-2. Mr. Beghdadi will discuss the possibility to do a CIFRE with subject in blind color image separation (possible application to mammography).
+1. Xhenis talked to the administration office of the university and they informed her that it is not legal to extend an internship contract. So an option would be to hire her as a part-time assistant engineer. Possible start in January.
+2. Mr. Beghdadi will discuss the possibility to do a CIFRE with the subject in blind color image separation (possible application to mammography).
 3. Meanwhile Xhenis asked Mr. Feng and Mr. Beghdadi for recommendation letters to help her in the job search.
 
 Color image:
 1. Xhenis presented slides on color old documents and the separation on different channels using RGB and HSV color space.
-2. Problems with scaling ambiguity and display of the images in their respective  channels.
+2. Problems with scaling ambiguity and display of the images in their respective channels.
 3. Xhenis needs to do a tutorial on color spaces and see which color spaces are more appropriate in segmentation, image quality enhancement (denoising, contrast enhancement). Add 'color section' accordingly to the ICASSP paper.
-4. Eventually some comparison between previous existing methods and our method for BSS should be made, if we want to aim for journal paper.
+4. Eventually some comparison between previous existing methods and our method for BSS should be made if we want to aim for a journal paper.
+
+### 27/11
+Administration:
+1. Azeddine gives his recommendation letter to Xhenis.
+2. Azeddine asks about the CIFRE opportunity.
+3. Xhenis provides the email addresses of the head of the master so that Azeddine can talk with him or her.
+
+Color image:
+1. Xhenis presents about color space and different applications (segmentation and denoising).
+2. Xhenis corrects her first presentation by paying attention to the scaling issue of the estimated components.
+3. Xhenis continue the research on color space in some existing papers and study the color image mixing model.
+ 
+
+
+## December 2020
