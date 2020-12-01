@@ -433,6 +433,13 @@ Color image:
 2. Xhenis corrects her first presentation by paying attention to the scaling issue of the estimated components.
 3. Xhenis continue the research on color space in some existing papers and study the color image mixing model.
  
-
-
 ## December 2020
+### 01/12
+Color image:
+1. Xhenis showed the display issue of HSV and LAB. The H channel in HSV colorspace has some block problem.
+2. Xhenis thinks that most of the color image denoising algorithms are in RGB space.
+3. Azeddien discussed the invertibility issue of the HSV-RGB transform.
+4. Azeddine suggests the Xhenis uses some photos of text images to see if the block problem in HSV is due to the compression.
+5. Fangchen proposes that Xhenis does a rehearsal for the scientific day's presentation.
+
+
