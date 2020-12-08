@@ -442,4 +442,14 @@ Color image:
 4. Azeddine suggests the Xhenis uses some photos of text images to see if the block problem in HSV is due to the compression.
 5. Fangchen proposes that Xhenis does a rehearsal for the scientific day's presentation.
 
+### 08/12
+Administration:
+1. Xhenis wants to know the procedure for January but we're still waiting for some news.
+
+Journal paper:
+1. We extend the journal paper by adding content on color image processing
+2. Xhenis wants to firstly fix the scaling problem before attacking the real-world data.
+3. Azeddine proposes to use some clean images from one dataset as a reference for the separation evaluation of degraded images in the same dataset.
+4. Or, we can just apply the developed method to some real-world images and just show the results without comparing them with other methods. 
+5. Xhenis can now provide a skeleton of the journal paper and Azeddine will help with the organization. 
 
